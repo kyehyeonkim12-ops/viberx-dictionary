@@ -1,0 +1,1 @@
+# viberx-dictionary
